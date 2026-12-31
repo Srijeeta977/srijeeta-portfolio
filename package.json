@@ -1,0 +1,36 @@
+{
+  "name": "srijeeta-portfolio",
+  "version": "0.1.0",
+  "description": "Srijeeta Dutta professional portfolio",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node scripts/fetch-github-contributions.mjs --soft",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "check:launch": "node scripts/check-launch-readiness.mjs",
+    "fetch:github": "node scripts/fetch-github-contributions.mjs"
+  },
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "lucide-react": "^1.94.0",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/cormorant-garamond": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
